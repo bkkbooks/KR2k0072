@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2k0072/WYG/v1/juan/16
+seq: 16
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2k0072_WYG_016-1a, image: WYG0579/WYG0579-0078a.png}
+body:
+  text: 河源紀畧質實臣等謹案西域河源載於史記大宛𫝊及漢書西域𫝊吐蕃河源載於唐書吐蕃𫝊及元史地理志附録自是言河源者或信西域而疑吐蕃或信吐蕃而疑西域各膠一説靡所折衷今自西陲底定蔥嶺南北咸𨽻版圖黄流所經無不與史漢相符合乾隆四十七年又特命侍衛阿彌達至星宿海西三百里阿勒坦郭勒窮溯眞源證以欽定輿地全圖乃知蔥嶺以東喀什噶爾葉爾羌和闐諸水至羅布淖爾伏流再出於阿勒坦噶達素齊老所謂重源潛發者前古所疑始渙然氷釋復蒙御製河源詩一章御製讀宋史河渠志一篇刋誤決疑徴今考古洵足昭垂日月𫝊信萬䙫謹仰遵聖訓詳述河源伏見之迹分合之派經過之方按今山川道里及星度測量畧仿水經注例編為質實五卷昔酈道元謂水陸路疎徃復不同淺見末聞非所詳究矧臣等學術弇鄙耳目未周而遭逢盛際同軌同文得以欽承㫖訓稽考輿圖山川萬里瞭若目前臣等職奉編摩不勝榮幸兢惕之至
+  hash: sha256:decc32a04f057bc4b479ed5066e2b7d469c2b220a672eb34e02176bccabb0b55
+metadata:
+  title: 欽定河源紀略
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:44:07.245640'
+  juan_title: 質實
+  source:
+    repository: kanripo
+    path: KR2k0072/KR2k0072_016.txt
+hash: sha256:df0239f98873de1aa79d83f4bf376c660962970b6698b071d3ced2126855cd94

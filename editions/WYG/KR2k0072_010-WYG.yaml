@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2k0072/WYG/v1/juan/10
+seq: 10
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定四庫全書河源紀畧列表臣等謹案年表月表昉自史記南史王僧䖍𫝊所謂旁行斜上體仿周譜者是也班固以下遞相沿襲然無用以譜地理者我聖祖仁皇帝始剏修皇輿表使千古沿革較若列眉欽定大清一統志祖述成規洵足為圖經圭臬河源發自西域道理綿長經緯脈絡非表不明謹自蔥嶺和闐以下列為河源分合伏見表四篇川原曲折取徑不同則逺近不能畫一惟仰測天象里數乃真謹遵欽定輿圖以極星出地髙下定南北緯度以中星偏西逺近定東西經度俾大河源流道里悉可攷稽為河源星度表一篇大河曲折盤繞方向各殊古稱百里小曲千里一曲一直者未盡其詳謹以四正四隅條分縷析為河源流行方向表一篇西域地名諸史所載遞有改易謹攷其沿革異同為河源今古地名表一篇其入貴徳堡以後詳見史志者不復録
+  hash: sha256:d4e70e80f3a22a3ce1fc3839370cf11dfb3fd5285fef749cad2845ae1f4b3cb6
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2k0072_WYG_010-1a, image: WYG0579/WYG0579-0044a.png}
+metadata:
+  title: 欽定河源紀略
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:44:07.245640'
+  juan_title: 列表
+  source:
+    repository: kanripo
+    path: KR2k0072/KR2k0072_010.txt
+hash: sha256:467b0cab25b456879ddbb3e78e1da02d78352925f76ede36703cd3a4c2b0ff3a

@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2k0072/WYG/v1/juan/5
+seq: 5
+front:
+  text: 欽定四庫全書史部十一
+  hash: sha256:5f8ab01fbfc809cc911a707e5aa22577e1ed198056f701795ddffcd84b7bc12f
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2k0072_WYG_005-1a, image: WYG0579/WYG0579-0007c.png}
+body:
+  text: 河源紀畧目録地理類四河渠之屬卷首上諭御製詩文凡例卷一圖説一卷二圖説二卷三圖説附卷四列表一卷五列表二卷六列表三卷七列表四卷八列表五卷九質實一卷十質實二卷十一質實三卷十二質實四卷十三質實五卷十四證古一卷十五證古二卷十六證古三卷十七證古四卷十八證古五卷十九證古六卷二十辨訛一卷二十一辨訛二卷二十二辨訛三卷二十三辨訛四卷二十四辨訛五卷二十五辨訛六卷二十六紀事一卷二十七紀事二卷二十八紀事三卷二十九紀事四卷三十紀事五卷三十一紀事六卷三十二雜録一卷三十三雜録二卷三十四雜録三卷三十五雜錄四
+  hash: sha256:f8c1f7e68e4a908901f3147cb40721a2102a15e3c7d20cf9be9a64a27857565a
+metadata:
+  title: 欽定河源紀略
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:44:07.245640'
+  juan_title: 目録
+  source:
+    repository: kanripo
+    path: KR2k0072/KR2k0072_005.txt
+hash: sha256:1ce08aae429ed253f27acfcbe7842aa9bd19da3333926c4ec06de6acb5b8a293

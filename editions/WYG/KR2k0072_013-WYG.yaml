@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2k0072/WYG/v1/juan/13
+seq: 13
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2k0072_WYG_013-1a, image: WYG0579/WYG0579-0059a.png}
+body:
+  text: 河源紀畧卷六列表三河源星度表按流沙以外亘古未入圖經故諸史所述道里之數率恍惚難據國家戡定西陲命使測量始能地鏡天璣毫釐不爽謹遵欽定輿圖以其星為緯自南山大源至北山支源得十一度以中星偏西為經自蔥嶺西源至貴徳堡入邊得三十一度共計南北二千二百里東西六千二百里其有重山綿亘名目不殊如蔥嶺巴彦哈拉山諸處則僅載總名以省繁衍
+  hash: sha256:fbfb1b961899352867b36805002a04e7653d0db14bdec834cabcd9e9935a9a14
+metadata:
+  title: 欽定河源紀略
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:44:07.245640'
+  juan_title: 卷六
+  source:
+    repository: kanripo
+    path: KR2k0072/KR2k0072_013.txt
+hash: sha256:977ba41a737ccf79753e36fc637e567da46642b27d37bb88fde20e0464a620ec

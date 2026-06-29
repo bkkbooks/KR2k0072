@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2k0072/WYG/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 欽定河源紀略
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:44:07.245640'
+  source:
+    repository: kanripo
+    path: KR2k0072/KR2k0072_000.txt
+hash: sha256:44a9990ef3a4c084b2c1bbab2e6d2611ef77a796670cc739ae3d666f42bcb631

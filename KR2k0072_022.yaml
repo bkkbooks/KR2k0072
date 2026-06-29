@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2k0072/krp/v1/juan/22
+seq: 22
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2k0072_WYG_022-1a, image: WYG0579/WYG0579-0111a.png}
+body:
+  text: 河源紀略證古謹案晉書裴秀作禹貢地域圖謂山川地名從來久逺多有變易說者或强牽引漸以暗昧于是甄摘舊文隨事注列是知輿地之學質之今尤宜證諸古也我皇上欽命使臣尋討河源得阿勒坦河源于噶逹素齊老之上距星宿海西三百餘里窮探靈祕逺軼前代臣等恭繹鴻訓乃知河出崑崙始見于蔥嶺和闐注蒲昌海而伏復潛行千五百餘里至青海西南發為阿勒坦河即所謂重源潛發者也然則西域河源與青海河源本自為一聖人謨訓足以垂則古今臣等欽奉睿裁旁搜載籍凡言河源有關典要者以類編緝卷一曰崑崙卷二曰蔥嶺河源卷三曰于闐河源卷四曰北山枝河曰蒲昌海卷五卷六曰青海重源通為六卷雖未足以仰和韶咸而禀承天藻亦庶幾知所研極云爾
+  hash: sha256:c642aa8d6ff3d43be85b4f6ed507025798e1f3d291073520b7741ac1d3cbb138
+metadata:
+  title: 欽定河源紀略
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:44:07.245640'
+  juan_title: 證古
+  source:
+    repository: kanripo
+    path: KR2k0072/KR2k0072_022.txt
+hash: sha256:ad15ca992debbba70364595d7e54a3d7c3b104dfd9918d825db322aead10a3f1

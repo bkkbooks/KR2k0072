@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2k0072/krp/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 欽定河源紀略
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:44:07.245640'
+  source:
+    repository: kanripo
+    path: KR2k0072/KR2k0072_000.txt
+hash: sha256:544271cbe7390e59d23058d27d36052c32905bb1c0b8470bf7a71348d19c3a9e

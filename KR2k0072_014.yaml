@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2k0072/krp/v1/juan/14
+seq: 14
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2k0072_WYG_014-1a, image: WYG0579/WYG0579-0065a.png}
+body:
+  text: 河源紀略卷七列表四河源流行方向表按洪河流徑之處雖百折必東然崇巖巨谷則隨山勢以旋轉平原曠野又縱橫曼衍各逐地形故所向不能一定大抵東北向者十之六七惟伏入青海則東南流其繞磧石山者盤折幾遍但未西南流耳謹以次表列凡黃河正源以大字書之其旁源則以細字分行用作識别焉
+  hash: sha256:41871252c0fb509c6435ea1d662265fc14dc6df26ec1c2365550690389fdfd4c
+metadata:
+  title: 欽定河源紀略
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:44:07.245640'
+  juan_title: 卷七
+  source:
+    repository: kanripo
+    path: KR2k0072/KR2k0072_014.txt
+hash: sha256:63d4ab401ab65080cf98b3e8f362755e4825aab7369932b1235d6f0e1b43781b
