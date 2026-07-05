@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2k0072_WYG_013-1a, image: WYG0579/WYG0579-0059a.png}
 body:
-  text: 河源紀略卷六列表三河源星度表按流沙以外亘古未入圖經故諸史所述道里之數率恍惚難據國家戡定西陲命使測量始能地鏡天璣毫釐不爽謹遵欽定輿圖以其星為緯自南山大源至北山支源得十一度以中星偏西為經自蔥嶺西源至貴德堡入邊得三十一度共計南北二千二百里東西六千二百里其有重山綿亘名目不殊如蔥嶺巴彥哈拉山諸處則僅載總名以省繁衍
-  hash: sha256:6e0535911796bea24500aec5b1b5b7a6b919b100f50b2c035bc0fc9c19226fd8
+  text: 河源紀畧卷六列表三河源星度表按流沙以外亘古未入圖經故諸史所述道里之數率恍惚難據國家戡定西陲命使測量始能地鏡天璣毫釐不爽謹遵欽定輿圖以其星為緯自南山大源至北山支源得十一度以中星偏西為經自蔥嶺西源至貴徳堡入邊得三十一度共計南北二千二百里東西六千二百里其有重山綿亘名目不殊如蔥嶺巴彦哈拉山諸處則僅載總名以省繁衍
+  hash: sha256:fbfb1b961899352867b36805002a04e7653d0db14bdec834cabcd9e9935a9a14
 metadata:
   title: 欽定河源紀略
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2k0072/KR2k0072_013.txt
-hash: sha256:e66254449f93e2682890823621bfe3ffd852f2500aac00e12254ba06b5202c67
+hash: sha256:58741fd74eebddd308d29e3bbbbebf6dfc7a7980dddf8a1bcc5b0662a291a48d

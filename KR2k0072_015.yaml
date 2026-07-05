@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2k0072_WYG_015-1a, image: WYG0579/WYG0579-0071c.png}
 body:
-  text: 河源紀略卷八列表五河源今古地名表按河所經西域諸國隨世異名今以河源為經以今古地名異同為緯證之昭代輿圖繩貫星羅瞭如指掌至青海部重見之蹟述河源者每以積石概之兹隨處分析訂正其非河流所經之地都邑分合名號沿革概不贅列焉
-  hash: sha256:93e244b4917d8ba83194eeae2f416ff288f3218d4bea5c4566a138c3cc1b1f5d
+  text: 河源紀畧卷八列表五河源今古地名表按河所經西域諸國隨世異名今以河源為經以今古地名異同為緯證之昭代輿圖繩貫星羅瞭如指掌至青海部重見之蹟述河源者每以積石概之兹隨處分析訂正其非河流所經之地都邑分合名號沿革概不贅列焉
+  hash: sha256:d4119ff4a069a49418d0e79b4f82b88a171f254109c6a644caeb78f016590645
 metadata:
   title: 欽定河源紀略
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2k0072/KR2k0072_015.txt
-hash: sha256:3bcc8f19962bd69308996667fe6e0854a3f3b3b85cf7ba06bb0767bf2f6deb6d
+hash: sha256:941e0c023af0bfa7b115cb880ec3ded8771a3333b9af485166cf240c9e72eb28
