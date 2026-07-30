@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR2k0072_000-WYG.yaml, hash: 'sha256:44a9990ef3a4c084b2c1bbab2e6d2611ef77a796670cc739ae3d666f42bcb631'}
   - {seq: 1, filename: KR2k0072_001-WYG.yaml, hash: 'sha256:e4672c520e398322786ea86bdef6f6078c0d68a992b5b11ed19cc72f439dcc54'}
-  - {seq: 2, filename: KR2k0072_002-WYG.yaml, hash: 'sha256:a49f189b4bb14fbf8212ee0330c37aa55edb879c7f689ae1fd9924ca32b75249'}
+  - {seq: 2, filename: KR2k0072_002-WYG.yaml, hash: 'sha256:7ad9420275152dc5e126192fa5f62e48b5b37715359191031af8cdb21f81c1a1'}
   - {seq: 3, filename: KR2k0072_003-WYG.yaml, hash: 'sha256:0e5890b36633cbe1e5af78df0b4353962ec5ffaef5d79cb9228ebf2eb7180e8c'}
   - {seq: 4, filename: KR2k0072_004-WYG.yaml, hash: 'sha256:172cc8e20a844745af3e746f7da0b0efd3996d10331855be6d48d56e3b396960'}
   - {seq: 5, filename: KR2k0072_005-WYG.yaml, hash: 'sha256:1ce08aae429ed253f27acfcbe7842aa9bd19da3333926c4ec06de6acb5b8a293'}
@@ -67,7 +67,7 @@ assets:
   - {seq: 47, filename: KR2k0072_047-WYG.yaml, hash: 'sha256:2896e2fae1851f9e9e29f12944b2679f9d5a51213faf369d618ebc05ba1db271'}
   markers:
   - {seq: 1, role: markers, filename: assets/KR2k0072_001-WYG.markers.yaml, hash: 'sha256:24a9f374f9ca3cb0f2e6ad0fb68ca4e12091ff8d58a88fc6a63d36648992b9c3'}
-  - {seq: 2, role: markers, filename: assets/KR2k0072_002-WYG.markers.yaml, hash: 'sha256:ee5707ef477e56e45780ff6a005e304120e5eca69a6a4b1e85f0716315d56395'}
+  - {seq: 2, role: markers, filename: assets/KR2k0072_002-WYG.markers.yaml, hash: 'sha256:69885af9c40977c68ba3c059c6aff6f86a72048947ae72c95197eebb50ac3a3e'}
   - {seq: 3, role: markers, filename: assets/KR2k0072_003-WYG.markers.yaml, hash: 'sha256:62eebc4ca83c7c6b517c8f61d2c7d5819f10b2258c2796b686671e181f15f00e'}
   - {seq: 4, role: markers, filename: assets/KR2k0072_004-WYG.markers.yaml, hash: 'sha256:5ba493325e103bc60355ba224f0e71eba918f353687fc427d437f216466675f2'}
   - {seq: 5, role: markers, filename: assets/KR2k0072_005-WYG.markers.yaml, hash: 'sha256:cff4f677f39d1874155b57f0a0f41da7fc386dea7a6bdb8c7a7b38148bd820d7'}
@@ -129,8 +129,8 @@ table_of_contents:
     marker_id: KR2k0072_WYG_002-1a
     span:
     - body
-    - 0
-    - 369
+    - 689
+    - 1058
   label: 御製河源詩
   type: section
   level: 1
@@ -584,4 +584,4 @@ table_of_contents:
   label: 卷三十五
   type: section
   level: 1
-hash: sha256:fb58cb07862f51ff1fdeaf6e2181e12eb7ac9d579c091dd2ec88d3673f288475
+hash: sha256:88e10e1889d96d297d909d8aa418343a02381820c89b3a73f4caf952d0ba4fa6
